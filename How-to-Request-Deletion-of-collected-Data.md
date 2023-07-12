@@ -1,0 +1,1 @@
+The ZAMSCHOLARS GRADE 12 App collects two information from users. Phone ID and Username to authenticate user who take part in discussions to ensure that they are real users and not bots. Please if you want this information deleted, please kindly send an email to poj_ezaga@yahoo.com with your names fullnames and email address and the data would be deleted from our servers
